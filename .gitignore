@@ -1,0 +1,41 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Logs and runtime outputs
+logs/
+*.log
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials, interview materials and diagnostic exports
+*.pem
+*.key
+*.pfx
+*.p12
+*.har
+*.log.*
+credentials*
+secrets*
+*.secret
+private/
+*interview*link*
+*interview*url*
+*interview*.txt
+*invite*.url
+*practice*.log*
